@@ -1,3 +1,4 @@
 - [Home](./)
 - [Installation](./installation)
+- [Commands and permissions](./Commands-and-permissions)
 - [Defining levels](./Defining-levels)
