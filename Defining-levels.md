@@ -58,7 +58,7 @@ luckPermsMeta: true
 > [!TIP]
 > Remember to reload the plugin after changing the configuration.
 
-## Setting the meta
+### Setting the meta
 This is done almost the same way as setting permissions and can be done using both command or the LuckPerms' web editor.
 
 For example the command giving the group `admin` operator level 4 would look like this:
