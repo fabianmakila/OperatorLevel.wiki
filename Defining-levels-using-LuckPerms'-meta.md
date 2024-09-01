@@ -17,3 +17,5 @@ For example the command giving the group `admin` operator level 4 would look lik
 `/lp group admin meta set operatorlevel 4`
 
 Or by using the web editor:
+
+![LuckPerms Web Editor](https://github.com/user-attachments/assets/81455a04-5d55-461f-aecd-b1c3e5162b60)
