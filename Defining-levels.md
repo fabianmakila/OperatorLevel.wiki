@@ -45,6 +45,9 @@ By default, OperatorLevels uses permissions to define the levels. The permission
 
 For example to give a player access to F3+F4 you'd want to give them the permission `operatorlevel.level.2`.
 
+> [!IMPORTANT]
+> You may need to re-log after updating the permissions for the level to apply.
+
 ## Defining levels using LuckPerms meta
 OperatorLevel also includes the ability to define operator levels using LuckPerms' meta system instead of permissions.
 This is more performant than the permission check and is recommended to be used over the permissions.
@@ -67,3 +70,8 @@ For example the command giving the group `admin` operator level 4 would look lik
 Or by using the web editor:
 
 ![LuckPerms Web Editor](https://github.com/user-attachments/assets/81455a04-5d55-461f-aecd-b1c3e5162b60)
+
+
+> [!IMPORTANT]
+> You may need to re-log after making changes to the meta for the level to update.
+> This is especially true when making meta changes to the groups.
