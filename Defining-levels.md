@@ -43,7 +43,7 @@ See the [Minecraft Wiki](https://minecraft.wiki/w/Permission_level) for more inf
 ## Defining levels using permissions
 By default, OperatorLevels uses permissions to define the levels. The permissions are in the following format: `operatorlevel.level.x`.
 
-For example to give a player access to the [Gamemode Switcher](https://minecraft.wiki/w/Game_mode_switcher) you'd want to give them the permission `operatorlevel.level.2`.
+For example to give a player access to the [game mode switcher](https://minecraft.wiki/w/Game_mode_switcher) you'd want to give them the permission `operatorlevel.level.2`.
 
 > [!NOTE]
 > You may need to run the `/operatorlevel reload` command after modifying the permissions for the changes to apply.
