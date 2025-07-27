@@ -24,7 +24,7 @@ There are permission levels from 0 to 4. Levels are incremental, meaning level n
   <tr>
     <td>2</td>
     <td>Gamemaster</td>
-    <td>Access to Gamemode Switcher (F3+F4), F3+N and Operator Items TAB</td>
+    <td>Access to [Gamemode Switcher](https://minecraft.wiki/w/Game_mode_switcher), F3+N and Operator Items TAB</td>
   </tr>
   <tr>
     <td>3</td>
@@ -43,7 +43,7 @@ See the [Minecraft Wiki](https://minecraft.wiki/w/Permission_level) for more inf
 ## Defining levels using permissions
 By default, OperatorLevels uses permissions to define the levels. The permissions are in the following format: `operatorlevel.level.x`.
 
-For example to give a player access to F3+F4 you'd want to give them the permission `operatorlevel.level.2`.
+For example to give a player access to the [Gamemode Switcher](https://minecraft.wiki/w/Game_mode_switcher) you'd want to give them the permission `operatorlevel.level.2`.
 
 > [!IMPORTANT]
 > You may need to run the `/operatorlevel reload` command after modifying the permissions for the changes to apply.
