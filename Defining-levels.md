@@ -24,7 +24,7 @@ There are permission levels from 0 to 4. Levels are incremental, meaning level n
   <tr>
     <td>2</td>
     <td>Gamemaster</td>
-    <td>Access to the <a href="https://minecraft.wiki/w/Game_mode_switcher" target="_blank">Gamemode Switcher</a>, F3+N and Operator Utilities</td>
+    <td>Access to the <a href="https://minecraft.wiki/w/Game_mode_switcher" target="_blank">Game mode switcher</a>, F3+N and Operator Utilities</td>
   </tr>
   <tr>
     <td>3</td>
