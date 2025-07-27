@@ -45,7 +45,7 @@ By default, OperatorLevels uses permissions to define the levels. The permission
 
 For example to give a player access to the [Gamemode Switcher](https://minecraft.wiki/w/Game_mode_switcher) you'd want to give them the permission `operatorlevel.level.2`.
 
-> [!IMPORTANT]
+> [!NOTE]
 > You may need to run the `/operatorlevel reload` command after modifying the permissions for the changes to apply.
 
 ## Defining levels using LuckPerms meta
@@ -58,7 +58,7 @@ To use this feature you must enable the `luckPermsMeta` config option.
 luckPermsMeta: true
 ```
 
-> [!TIP]
+> [!IMPORTANT]
 > Remember to reload the plugin after changing the configuration.
 
 ### Setting the meta
@@ -72,6 +72,6 @@ Or by using the web editor:
 ![LuckPerms Web Editor](https://github.com/user-attachments/assets/81455a04-5d55-461f-aecd-b1c3e5162b60)
 
 
-> [!IMPORTANT]
+> [!NOTE]
 > You may need to run the `/webhooklogger reload` command after making changes to the meta for the level to update.
 > This is especially true when making meta changes to the groups.
