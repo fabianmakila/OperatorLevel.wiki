@@ -24,7 +24,7 @@ There are permission levels from 0 to 4. Levels are incremental, meaning level n
   <tr>
     <td>2</td>
     <td>Gamemaster</td>
-    <td>Access to F3+F4, F3+N and Operator Items TAB</td>
+    <td>Access to Gamemode Switcher (F3+F4), F3+N and Operator Items TAB</td>
   </tr>
   <tr>
     <td>3</td>
