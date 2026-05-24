@@ -40,29 +40,19 @@ There are permission levels from 0 to 4. Levels are incremental, meaning level n
 
 See the [Minecraft Wiki](https://minecraft.wiki/w/Permission_level) for more information.
 
-## Defining levels using permissions
-By default, OperatorLevels uses permissions to define the levels. The permissions are in the following format: `operatorlevel.level.x`.
-
-For example to give a player access to the [game mode switcher](https://minecraft.wiki/w/Game_mode_switcher) you'd want to give them the permission `operatorlevel.level.2`.
-
-> [!NOTE]
-> You may need to run the `/operatorlevel reload` command after modifying the permissions for the changes to apply.
-
 ## Defining levels using LuckPerms meta
-OperatorLevel also includes the ability to define operator levels using LuckPerms' meta system instead of permissions.
-This is more performant than the permission check and is recommended to be used over the permissions.
+By default, OperatorLevel uses LuckPerms' meta system to define the levels.
+Using LuckPerms' meta system is preferred over the permission system.
 
-To use this feature you must enable the `luckPermsMeta` config option.
-```yml
-# Use LuckPerms' meta system instead of permissions to define levels.
-luckPermsMeta: true
+To use this feature the `luck-perms-meta` config option must be set to `true`.
+```toml
+# Use LuckPerms' meta system to define levels.
+# Will fallback to a permission based system if LuckPerms isn't available.
+luck-perms-meta = true
 ```
 
-> [!IMPORTANT]
-> Remember to reload the plugin after changing the configuration.
-
 ### Setting the meta
-This is done almost the same way as setting permissions and can be done using both command or the LuckPerms' web editor.
+This can be done using either commands or with the LuckPerms' web editor
 
 For example the command giving the group `admin` operator level 4 would look like this:
 `/lp group admin meta set operatorlevel 4`
@@ -73,5 +63,23 @@ Or by using the web editor:
 
 
 > [!NOTE]
-> You may need to run the `/webhooklogger reload` command after making changes to the meta for the level to update.
+> You may need to run the `/webhooklogger reload` command after making changes for the level to update.
 > This is especially true when making meta changes to the groups.
+
+## Defining levels using permissions
+OperatorLevels also includes a permission based system to define the levels. The permissions are in the following format: `operatorlevel.level.x`. 
+
+To use this feature the `luck-perms-meta` config option must be set to `false`.
+```toml
+# Use LuckPerms' meta system to define levels.
+# Will fallback to a permission based system if LuckPerms isn't available.
+luck-perms-meta = false
+```
+
+> [!IMPORTANT]
+> Remember to reload the plugin after changing the configuration.
+
+For example to give a player access to the [game mode switcher](https://minecraft.wiki/w/Game_mode_switcher) you'd want to give them the permission `operatorlevel.level.2`.
+
+> [!NOTE]
+> You may need to run the `/operatorlevel reload` command after modifying levels for the changes to apply.
